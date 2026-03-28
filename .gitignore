@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtual environment
+venv/
+env/
+ENV/
+*.env
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / cache files
+*.egg-info/
+*.egg
+dist/
+build/
+
+# PyInstaller
+*.spec
+*.exe
+*.dll
+*.so
+
+# Logs
+*.log
+
+# Other temporary files
+*.tmp
+*.bak
+*.swp
